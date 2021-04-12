@@ -82,6 +82,7 @@ parts:
       - libonig5
       - libparted2
       - libslang2
+      - libubootenv-tool
       - libusb-1.0-0
       - linux-tools-common
       - lm-sensors
@@ -117,7 +118,6 @@ parts:
       - tmux
       - tpm2-tools
       - tree
-      - u-boot-tools
       - unzip
       - usbutils
       - util-linux
