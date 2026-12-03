@@ -1,5 +1,5 @@
 name: toolbox
-version: "0.11.13"
+version: "0.11.14"
 summary: Swiss knife of shell tools
 description: |
   Set of useful shell tools to be used on Ubuntu/Ubuntu core systems.
@@ -113,6 +113,7 @@ parts:
       - tcpdump
       - time
       - tmux
+      - tpm2-tools
       - tree
       - u-boot-tools
       - unzip
