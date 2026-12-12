@@ -1,5 +1,5 @@
 name: toolbox
-version: "0.11.14"
+version: "0.11.15"
 summary: Swiss knife of shell tools
 description: |
   Set of useful shell tools to be used on Ubuntu/Ubuntu core systems.
@@ -77,6 +77,7 @@ parts:
       - jq
       - keyutils
       - libdb5.3
+      - libgpiod3
       - libgpm2
       - liblz4-1
       - libmagic1
